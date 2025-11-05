@@ -1,0 +1,6 @@
+[client]
+showErrorDetails = "none"
+
+[theme]
+backgroundColor="#f1a795ff"
+font="tahoma"
